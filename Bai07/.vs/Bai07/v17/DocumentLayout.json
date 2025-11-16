@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BAI_TAP\\LAP_TRINH_TRUC_QUAN\\Lab3\\Bai07\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A75E9BF5-8C69-46EB-BB6E-F4976752A31A}|Bai07.csproj|D:\\BAI_TAP\\LAP_TRINH_TRUC_QUAN\\Lab3\\Bai07\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75E9BF5-8C69-46EB-BB6E-F4976752A31A}|Bai07.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75E9BF5-8C69-46EB-BB6E-F4976752A31A}|Bai07.csproj|D:\\BAI_TAP\\LAP_TRINH_TRUC_QUAN\\Lab3\\Bai07\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A75E9BF5-8C69-46EB-BB6E-F4976752A31A}|Bai07.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75E9BF5-8C69-46EB-BB6E-F4976752A31A}|Bai07.csproj|D:\\BAI_TAP\\LAP_TRINH_TRUC_QUAN\\Lab3\\Bai07\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75E9BF5-8C69-46EB-BB6E-F4976752A31A}|Bai07.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75E9BF5-8C69-46EB-BB6E-F4976752A31A}|Bai07.csproj|d:\\bai_tap\\lap_trinh_truc_quan\\lab3\\bai07\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75E9BF5-8C69-46EB-BB6E-F4976752A31A}|Bai07.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BAI_TAP\\LAP_TRINH_TRUC_QUAN\\Lab3\\Bai07\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\BAI_TAP\\LAP_TRINH_TRUC_QUAN\\Lab3\\Bai07\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T04:45:46.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\BAI_TAP\\LAP_TRINH_TRUC_QUAN\\Lab3\\Bai07\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "D:\\BAI_TAP\\LAP_TRINH_TRUC_QUAN\\Lab3\\Bai07\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T04:44:47.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\BAI_TAP\\LAP_TRINH_TRUC_QUAN\\Lab3\\Bai07\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\BAI_TAP\\LAP_TRINH_TRUC_QUAN\\Lab3\\Bai07\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T08:46:09.3Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\BAI_TAP\\LAP_TRINH_TRUC_QUAN\\Lab3\\Bai07\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\BAI_TAP\\LAP_TRINH_TRUC_QUAN\\Lab3\\Bai07\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwDkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T08:55:37.36Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
